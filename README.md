@@ -1,11 +1,10 @@
 # 👋 Hola, soy Pablo Martinez Amunarriz
 
-Soy graduado en Ingeniería Informática con mención en Ingeniería del Software en la Universidad del País Vasco (UPV/EHU). Actualmente curso un Máster en Desarrollo de Aplicaciones y Servicios Web en la Universidad Internacional de Valencia (VIU). Me interesa el desarrollo de software y me gusta enfrentarme a nuevos retos que me ayuden a mejorar mis habilidades. 
-
-En este espacio encontrarás algunos de mis proyectos, desde trabajos académicos hasta ideas en las que experimento y aprendo.  
-
-## 🛠 Lo que hago  
-Me gusta construir cosas que funcionen bien y sean fáciles de usar. Siempre estoy explorando nuevas formas de mejorar mi código y aprender de cada proyecto.  
+Soy un Ingeniero informático especializado en desarrollo de software, con enfoque en aplicaciones web y perfil full stack.
+ 
+Tras finalizar mi máster en Desarrollo de Aplicaciones y Servicios Web, he consolidado una base sólida tanto en frontend como en backend. Disfruto especialmente del proceso de construir soluciones completas, desde la idea inicial hasta su puesta en producción.
+ 
+Me motiva trabajar en entornos donde se valore el código limpio, el aprendizaje continuo y el trabajo en equipo. Actualmente continúo desarrollándome profesionalmente, buscando mejorar cada día y aportar valor real en los proyectos en los que participo.
 
 ## 📫 Contacto  
 ✉️ Correo: pablo121002@gmail.com  
